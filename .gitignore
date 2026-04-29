@@ -1,0 +1,79 @@
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment
+.env
+.env.local
+.env.*.local
+frontend/.env
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite3
+
+# Uploads
+uploads/
+temp/
+
+# Test coverage
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Node (for frontend)
+node_modules/
+frontend/node_modules/
+.next/
+out/
+dist/
+frontend/dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.pdf
+test_images/
+temp_data/
+frontend/__pycache__/
+data/app_runtime/
+code_chat/

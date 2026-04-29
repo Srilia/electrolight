@@ -1,0 +1,125 @@
+.help-page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 8px 0 40px;
+}
+
+.help-hero {
+  margin-bottom: 22px;
+  padding: 24px 28px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  color: white;
+  box-shadow: var(--shadow-md);
+}
+
+.help-hero h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+}
+
+.help-hero p {
+  margin: 0;
+  opacity: 0.92;
+}
+
+.help-card {
+  margin-bottom: 18px;
+  padding: 22px;
+  border-radius: 20px;
+  background: white;
+  border: 1px solid rgba(37, 99, 235, 0.10);
+  box-shadow: var(--shadow-sm);
+}
+
+.help-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.help-card-header h2 {
+  margin: 0;
+  font-size: 1.16rem;
+  color: #14396d;
+}
+
+.help-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  font-weight: 700;
+}
+
+.help-steps {
+  display: grid;
+  gap: 16px;
+  padding-left: 20px;
+}
+
+.help-steps li {
+  line-height: 1.75;
+  color: var(--color-text);
+}
+
+.help-steps strong,
+.help-faq-item h3 {
+  color: #14396d;
+}
+
+.help-steps p,
+.help-faq-item p {
+  margin: 8px 0 0;
+  color: var(--color-text-secondary);
+}
+
+.inline-code {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  font-size: 0.92em;
+  font-weight: 600;
+}
+
+.help-faq {
+  display: grid;
+  gap: 16px;
+}
+
+.help-faq-item {
+  padding: 16px;
+  border-radius: 16px;
+  background: #f8fbff;
+  border: 1px solid rgba(37, 99, 235, 0.10);
+}
+
+.help-faq-item h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.help-links {
+  display: grid;
+  gap: 10px;
+  padding-left: 20px;
+}
+
+.help-links a {
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .help-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,271 @@
+/**
+ * SearchBox 样式
+ */
+
+.search-box {
+  width: 100%;
+  margin-bottom: var(--spacing-lg);
+}
+
+/* 搜索输入组 */
+.search-input-group {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.search-input {
+  flex: 1;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border: 2px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  font-size: var(--font-size-base);
+  transition: all var(--transition-fast);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.1);
+}
+
+.search-input:disabled {
+  background-color: var(--color-bg);
+  cursor: not-allowed;
+}
+
+/* 搜索按钮 */
+.search-btn {
+  background-color: var(--color-primary);
+  color: white;
+  padding: var(--spacing-md) var(--spacing-xl);
+  border: none;
+  border-radius: var(--border-radius-lg);
+  cursor: pointer;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+  min-width: 80px;
+}
+
+.search-btn:hover:not(:disabled) {
+  background-color: var(--color-primary-dark);
+  box-shadow: var(--shadow-md);
+}
+
+.search-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.search-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* 高级搜索按钮 */
+.advanced-toggle {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--border-radius-lg);
+  cursor: pointer;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+}
+
+.advanced-toggle:hover {
+  background-color: rgba(25, 118, 210, 0.1);
+}
+
+.advanced-toggle:disabled {
+  border-color: #ccc;
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+/* 高级过滤面板 */
+.advanced-filters {
+  margin-top: var(--spacing-md);
+  padding: var(--spacing-lg);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 过滤组 */
+.filter-group {
+  margin-bottom: var(--spacing-md);
+}
+
+.filter-group:last-of-type {
+  margin-bottom: 0;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text);
+  font-weight: 500;
+  font-size: var(--font-size-sm);
+}
+
+.filter-group select,
+.filter-group input[type='date'] {
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  font-size: var(--font-size-base);
+  font-family: inherit;
+  transition: all var(--transition-fast);
+}
+
+.filter-group select:focus,
+.filter-group input[type='date']:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.1);
+}
+
+.filter-group select:disabled,
+.filter-group input[type='date']:disabled {
+  background-color: var(--color-bg);
+  cursor: not-allowed;
+}
+
+/* 过滤行 (日期范围) */
+.filter-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-md);
+}
+
+/* 过滤操作按钮 */
+.filter-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--color-border);
+}
+
+.clear-filters-btn,
+.apply-filters-btn {
+  flex: 1;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+
+.clear-filters-btn {
+  background-color: #f0f0f0;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+
+.clear-filters-btn:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+.apply-filters-btn {
+  background-color: var(--color-success);
+  color: white;
+}
+
+.apply-filters-btn:hover:not(:disabled) {
+  background-color: #218838;
+  box-shadow: var(--shadow-md);
+}
+
+.clear-filters-btn:disabled,
+.apply-filters-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* 搜索提示 */
+.search-tips {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background-color: #f0f7ff;
+  border: 1px solid #b8daff;
+  border-radius: var(--border-radius);
+  color: #004085;
+  font-size: var(--font-size-sm);
+}
+
+.tips-icon {
+  flex-shrink: 0;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .search-input-group {
+    flex-direction: column;
+  }
+
+  .search-input,
+  .search-btn,
+  .advanced-toggle {
+    width: 100%;
+  }
+
+  .filter-row {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-actions {
+    flex-direction: column;
+  }
+
+  .clear-filters-btn,
+  .apply-filters-btn {
+    width: 100%;
+  }
+
+  .advanced-filters {
+    padding: var(--spacing-md);
+  }
+
+  .search-tips {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-input {
+    padding: var(--spacing-sm) var(--spacing-md);
+  }
+
+  .search-btn,
+  .advanced-toggle {
+    padding: var(--spacing-sm) var(--spacing-md);
+  }
+
+  .search-tips {
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-size: 12px;
+  }
+}

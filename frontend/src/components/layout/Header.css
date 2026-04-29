@@ -1,0 +1,122 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.88);
+  border-bottom: 1px solid rgba(37, 99, 235, 0.12);
+  box-shadow: 0 10px 28px rgba(37, 99, 235, 0.08);
+  backdrop-filter: blur(14px);
+}
+
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  color: var(--color-text);
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.logo-text {
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #163a6b;
+}
+
+.header-nav {
+  display: flex;
+  gap: 10px;
+  margin: 0 var(--spacing-lg);
+}
+
+.nav-link {
+  padding: 10px 14px;
+  border-radius: 999px;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.nav-link:hover {
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.14);
+}
+
+.language-btn {
+  border: none;
+  background: transparent;
+  color: var(--color-text-secondary);
+  padding: 7px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.language-btn.active {
+  background: var(--color-primary);
+  color: white;
+}
+
+.header-btn {
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.header-btn:hover {
+  background: #dbeafe;
+  border-color: rgba(37, 99, 235, 0.22);
+}
+
+@media (max-width: 768px) {
+  .header-content {
+    padding: 0 var(--spacing-md);
+    gap: 10px;
+  }
+
+  .header-nav {
+    gap: 6px;
+    margin: 0 var(--spacing-md);
+  }
+
+  .nav-link,
+  .header-btn {
+    padding: 8px 10px;
+    font-size: var(--font-size-sm);
+  }
+
+  .language-btn {
+    padding: 6px 8px;
+  }
+}
