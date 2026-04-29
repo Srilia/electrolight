@@ -168,44 +168,6 @@ npm run dev
 
 - `http://127.0.0.1:5173/`
 
-## 发布与上传建议 / Release and Upload Notes
-
-### 不建议提交到 GitHub 的内容 / Do not upload these to GitHub
-
-- `.env`
-- `frontend/.env`
-- `.venv/`
-- `frontend/node_modules/`
-- `frontend/dist/`
-- `data/app_runtime/`
-- `code_chat/`
-- 本地 PDF、聊天记录、预览副本  
-  Local PDFs, chat history, and preview copies
-
-### 当前仓库检查结果 / Current Repository Check Summary
-
-- 已扫描可分享文件，未发现应公开文件中的明文真实 API Key  
-  Shareable files were scanned and no real plaintext API keys were found in files that should be published
-- `.env.example` 中仅包含占位符 `your_api_key_here`，这属于正常示例内容  
-  `.env.example` only contains the placeholder `your_api_key_here`, which is expected
-- `.gitignore` 已覆盖常见本地文件、构建产物、运行时数据和密钥文件  
-  `.gitignore` already covers common local files, build artifacts, runtime data, and secret files
-- 根目录当前尚未形成正式提交历史，上传前建议先本地执行一次 `git status` 再确认  
-  The project is not yet in a clean committed state; run `git status` before publishing
-
-### 上传前最后检查 / Final Checklist Before Upload
-
-1. 确认 `.env` 和 `frontend/.env` 没有被加入版本控制  
-   Make sure `.env` and `frontend/.env` are not tracked
-2. 确认 `data/app_runtime/` 中没有想保留的私人数据  
-   Make sure `data/app_runtime/` does not contain private data you want to keep local
-3. 本地启动一次前后端并验证主链路  
-   Start backend and frontend locally and verify the main flow
-4. 检查上传、文献库、PDF 预览、问答、设置页面是否正常  
-   Verify upload, library, PDF preview, chat, and settings
-5. 再执行一次 `git status` 和 `git diff --stat`  
-   Run `git status` and `git diff --stat` one last time
-
 ## 项目定位 / Project Scope
 
 这个项目当前是一个垂直场景研究工具，重点服务于电池电解质文献理解与问答，不是通用材料平台。
